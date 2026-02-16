@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post">
+        {% csrf_token %}
+        <label >Name: </label>
+        <input type="text" name="name"><br>
+        <input type="radio"id="A" name="gender" value="Male">
+        <label id="A" >Male</label>
+        <input type="radio" id="B" name="gender" value="Female">
+        <label id="B" >Female</label><br>
+        <label >disease: </label>
+        <input type="text" name="disease"><br>
+
+        <input type="radio"id="A" name="service" value="a">
+        <label id="A" >doctor visit</label>
+        <input type="radio" id="B" name="service" value="b">
+        <label id="B" >lab test</label><br>
+
+        <button type="Submit">Submit</button>
+    </form>
+</body>
+</html>

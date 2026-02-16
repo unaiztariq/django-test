@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+</head>
+<body>
+    <h2>Welcome to Health Care.</h2>
+    {% if num %}
+        <p>{{num}}</p>
+    {% endif %}
+    {% if name %}
+        <form method="post">
+            {% csrf_token %}
+            <label>Insurance Amount:</label>
+            <input type="number" name="insurance" required><br>
+
+            <input type="hidden" name="name"  value= {{name}}><br>
+
+            <input type="radio"id="A" name="clinic" value="a">
+            <label id="A" >clinic A</label>
+            <input type="radio" id="B" name="clinic" value="b">
+            <label id="B" >clinic B</label>
+            <input type="radio" id="C"name="clinic" value="c">
+            <label id="C" >clinic C</label><br>
+
+
+            <input type="radio"id="A" name="claims" value="a">
+            <label id="A" >doctor visit</label>
+            <input type="radio" id="B" name="claims" value="b">
+            <label id="B" >lab test</label><br>
+            
+            <button type="Submit">Submit</button>
+        </form>
+    {% else %}
+        <form method="get">
+        <label >Name: </label>
+            <input type="text" name="name"><br>
+            <button type="Submit">Submit</button>
+        </form>
+    
+    {% endif %}
+
+    
+</body>
+</html>
